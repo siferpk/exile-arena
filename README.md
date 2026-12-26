@@ -2,10 +2,10 @@
 
 **Fight for your place.**
 
-![Exile Arena cover](cover.png)
-
 Team-deathmatch arena FPS in your browser. Play it free on itch.io:
 https://jensenhuangaming.itch.io/exile-arena
+
+![Exile Arena cover](cover.png)
 
 ## Features
 
@@ -16,6 +16,7 @@ https://jensenhuangaming.itch.io/exile-arena
 - Six weapons with upgrades, abilities, perks and house rules
 - Kills to win: presets 20 / 40 / 80 / 160, adjustable in steps of 20 up to 320
 - Fighter customisation, difficulties including Adaptive
+- Screen orientation: Auto / Landscape / Portrait — on phones the game auto-rotates to your selection even where orientation lock is blocked (itch/X in-app browser); on PC, Portrait shows upright letterboxed. Hardened for X/Twitter in-app browser (WebGL retry, blocked-storage fallback).
 
 ## Controls
 
