@@ -2,6 +2,8 @@
 
 **Fight for your place.**
 
+![Exile Arena cover](cover.png)
+
 Team-deathmatch arena FPS in your browser. Play it free on itch.io:
 https://jensenhuangaming.itch.io/exile-arena
 
